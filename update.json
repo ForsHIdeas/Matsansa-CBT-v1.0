@@ -1,0 +1,10 @@
+{
+  "versionCode": 42,
+  "versionName": "1.0",
+  "packageName": "com.mtsn1makassar.matsansacbt",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build42.apk",
+  "size": 1754233,
+  "sha256": "C6492C2E6B68ACC2480D6D350BFE78B5105D63A9BDA2A2D6B670272AC5EA76FE",
+  "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
+  "changelog": "Pemberitahuan pembaruan, pemeriksaan APK sebelum pemasangan, dan pemulihan komponen ujian."
+}
