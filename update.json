@@ -1,10 +1,10 @@
 {
-  "versionCode": 43,
+  "versionCode": 44,
   "versionName": "1.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build43.apk",
-  "size": 1756292,
-  "sha256": "1DAD84D91E887B51A86160786166D9AAA17EEE13559BD410186F97097FA9B29B",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build44.apk",
+  "size": 1756439,
+  "sha256": "7CA71F877DFB441FC8C74E6CDEAF96B135922E0F43BCC14E6D814B816AD3A16D",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Build 43 memperbaiki penguncian jawaban saat waktu habis, percobaan simpan ulang, dan perhitungan sisa waktu. Selesaikan kiriman tertunda sebelum memperbarui. Periksa kelas sebelum memulai ujian."
+  "changelog": "Build 44 mengenali variasi penulisan kelas, membedakan bukti simulasi dari ujian resmi, dan memperjelas pesan versi. Kirim ulang tetap memakai bukti pertama. Selesaikan kiriman tertunda sebelum memperbarui."
 }
