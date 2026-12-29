@@ -1,10 +1,10 @@
 {
-  "versionCode": 47,
-  "versionName": "1.0",
+  "versionCode": 48,
+  "versionName": "2.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build47.apk",
-  "size": 1755406,
-  "sha256": "7944ABE6CEBA0F932E5A3085DC57DE7FC10500BAB39526E77034555B033E2A84",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build48.apk",
+  "size": 1728397,
+  "sha256": "630391D97CD23F9892A3728E68B38CE1BA87B95A3FDBD87791F6611C8F4DD368",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Build 47 memperbesar judul ujian dan jam. Jawaban terpilih serta nomor yang sudah dijawab tampil hijau penuh dengan tulisan putih. Bendera kuning tetap terlihat pada soal yang sudah dijawab. Pastikan semua kiriman sudah diterima sebelum memperbarui."
+  "changelog": "Banner dan latar memakai motif halaman ujian, disertai kilau dari bingkai ke teks dan kembali ke bingkai. Tampilan tombol tetap sama. Selama jawaban dikirim, lingkaran berputar dan tiga titik bergerak. Centang muncul setelah bukti diterima. Suara pembaruan lebih lembut dan latihan lokal lima soal dihapus."
 }
