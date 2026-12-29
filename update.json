@@ -1,10 +1,10 @@
 {
-  "versionCode": 45,
+  "versionCode": 46,
   "versionName": "1.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build45.apk",
-  "size": 1756552,
-  "sha256": "C02DA011E2BD1864E18CC5365825C16DFEB939C4080E97EA354E7FAD7B9F36E0",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build46.apk",
+  "size": 1757359,
+  "sha256": "7A2662A05F0DDBE44B4747940742D372F5799277CD2274B499759A1ECECF355E",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Build 45 menghapus permintaan pengaturan baterai. Saat pertama masuk, cukup izinkan kamera dan tampilan di atas aplikasi lain, lalu sematkan aplikasi. Sematan terlepas memicu peringatan tanpa pengurangan poin. Judul ujian lebih besar. Navigasi bawah menampilkan centang hijau dan bendera kuning. Ketuk Keluar sekali untuk menyimpan data selama 3 detik. Aplikasi menutup 1 detik kemudian dengan suara keluar 40%. Pastikan jawaban sudah diterima sebelum memperbarui."
+  "changelog": "Build 46 memperbarui halaman ujian, membedakan panel volume dan layar tidur dari perpindahan aplikasi, serta memberi jeda 1,5 detik saat berpindah. Suara keluar 35%. Saat keluar normal, volume media yang lebih tinggi diturunkan ke sekitar 15% jika diizinkan HP. Pastikan jawaban sudah diterima sebelum memperbarui."
 }
