@@ -1,18 +1,18 @@
 # Matsansa CBT untuk Android
 
-**Versi 2.0 · Build 48** &nbsp; | &nbsp; ForsHIdeas &nbsp; | &nbsp; Untuk uji coba
+**Versi 2.0 · Build 49** &nbsp; | &nbsp; ForsHIdeas &nbsp; | &nbsp; Untuk uji coba
 
-[Unduh Matsansa CBT untuk Android](https://github.com/ForsHIdeas/Matsansa-CBT-v1.0/raw/refs/heads/main/Matsansa-CBT-Build48.apk) · 1,73 MB
+[Unduh Matsansa CBT untuk Android](https://github.com/ForsHIdeas/Matsansa-CBT-v1.0/raw/refs/heads/main/Matsansa-CBT-Build49.apk) · 1,73 MB
 
 ## Cara memperbarui
 
 1. Tunggu bukti penerimaan jawaban. Jika masih tertunda, minta bantuan pengawas.
 2. Unduh APK di atas atau periksa pembaruan di aplikasi. Pasang sebagai pembaruan tanpa menghapus aplikasi dan datanya.
-3. Pastikan versi di aplikasi menunjukkan Build 48 sebelum memulai ujian baru.
+3. Pastikan versi di aplikasi menunjukkan Build 49 sebelum memulai ujian baru.
 
 ## Perubahan versi 2.0
 
-Banner dan latar memakai motif halaman ujian, disertai kilau dari bingkai ke teks dan kembali ke bingkai. Tampilan tombol tetap sama. Selama jawaban dikirim, lingkaran berputar dan tiga titik bergerak. Centang muncul setelah bukti diterima. Suara pembaruan lebih lembut dan latihan lokal lima soal dihapus.
+Profil tersimpan setelah token diterima. Draf ujian bisa dibuka kembali. Kiriman yang tertunda diperiksa saat jaringan pulih. Hasil yang sudah dihapus admin ditandai di Cek Ujian jika bukti sempat tertunda.
 
 Untuk mulai ujian, gunakan paket terbaru dan token pengawas. Jika jawaban masih menunggu konfirmasi, buka Cek Ujian dan hubungi pengawas.
 
@@ -22,6 +22,6 @@ Android 6 atau lebih baru, perangkat ARM 32-bit dan 64-bit. Dukungan perangkat p
 
 - Nama paket `com.mtsn1makassar.matsansacbt`
 - SHA-256 sertifikat `E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD`
-- SHA-256 APK `630391D97CD23F9892A3728E68B38CE1BA87B95A3FDBD87791F6611C8F4DD368`
+- SHA-256 APK `D76EFA3ADA4CEBF15DA41C3FB2164ABB49A3A0BF12FCEA33AEED7B72D8DBFB1B`
 
 [Informasi versi untuk aplikasi](./update.json)
