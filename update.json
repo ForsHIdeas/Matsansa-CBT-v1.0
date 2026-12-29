@@ -1,10 +1,10 @@
 {
-  "versionCode": 46,
+  "versionCode": 47,
   "versionName": "1.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build46.apk",
-  "size": 1757359,
-  "sha256": "7A2662A05F0DDBE44B4747940742D372F5799277CD2274B499759A1ECECF355E",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build47.apk",
+  "size": 1755406,
+  "sha256": "7944ABE6CEBA0F932E5A3085DC57DE7FC10500BAB39526E77034555B033E2A84",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Build 46 memperbarui halaman ujian, membedakan panel volume dan layar tidur dari perpindahan aplikasi, serta memberi jeda 1,5 detik saat berpindah. Suara keluar 35%. Saat keluar normal, volume media yang lebih tinggi diturunkan ke sekitar 15% jika diizinkan HP. Pastikan jawaban sudah diterima sebelum memperbarui."
+  "changelog": "Build 47 memperbesar judul ujian dan jam. Jawaban terpilih serta nomor yang sudah dijawab tampil hijau penuh dengan tulisan putih. Bendera kuning tetap terlihat pada soal yang sudah dijawab. Pastikan semua kiriman sudah diterima sebelum memperbarui."
 }
