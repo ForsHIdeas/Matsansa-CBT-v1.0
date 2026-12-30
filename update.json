@@ -1,10 +1,10 @@
 {
-  "versionCode": 49,
+  "versionCode": 50,
   "versionName": "2.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build49.apk",
-  "size": 1728492,
-  "sha256": "D76EFA3ADA4CEBF15DA41C3FB2164ABB49A3A0BF12FCEA33AEED7B72D8DBFB1B",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build50.apk",
+  "size": 1731623,
+  "sha256": "24725A5D28B4C0E08434C95AD5A5BE8F1E27E843965C30B05394633EE33BFA94",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Profil tersimpan setelah token diterima. Draf ujian bisa dibuka kembali. Kiriman yang tertunda diperiksa saat jaringan pulih. Hasil yang sudah dihapus admin ditandai di Cek Ujian jika bukti sempat tertunda."
+  "changelog": "Alarm pelanggaran dan suara Hayo memakai volume penuh melalui speaker HP saat ujian. Volume media kembali setelah alarm berhenti. Uji alarm dari Pengaturan tanpa memulai ujian atau menambah catatan keluar. Riwayat menampilkan build terpasang, perubahan sebelumnya dan pembaruan yang sudah terdeteksi."
 }
