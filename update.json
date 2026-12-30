@@ -1,10 +1,10 @@
 {
-  "versionCode": 50,
+  "versionCode": 51,
   "versionName": "2.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build50.apk",
-  "size": 1731623,
-  "sha256": "24725A5D28B4C0E08434C95AD5A5BE8F1E27E843965C30B05394633EE33BFA94",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build51.apk",
+  "size": 1734315,
+  "sha256": "F28FDE24EEB0D304863D947AEC2B83BF03933E618275D27602BB8632E151D17D",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Alarm pelanggaran dan suara Hayo memakai volume penuh melalui speaker HP saat ujian. Volume media kembali setelah alarm berhenti. Uji alarm dari Pengaturan tanpa memulai ujian atau menambah catatan keluar. Riwayat menampilkan build terpasang, perubahan sebelumnya dan pembaruan yang sudah terdeteksi."
+  "changelog": "Di Cek Ujian, pilih Hapus pada satu riwayat yang sudah selesai. Hanya kartu di HP yang dihapus. Kiriman tertunda dan nilai di dashboard tetap tersimpan. Suara notifikasi pembaruan tidak memotong alarm ujian. Jika HP membatasi kenaikan volume, aplikasi mencoba mengembalikannya ke tingkat awal. Alarm keluar ujian memakai volume Alarm Android, terpisah dari volume media. Jika diizinkan, volume alarm naik sementara ke 100% lalu dipulihkan. Mode Jangan Ganggu dapat tetap aktif bila mengizinkan alarm. Saat headset atau Bluetooth terhubung, aplikasi memeriksa jalur suara sebelum menaikkan volume. Jika Android memblokir alarm atau mendeteksi keluaran lain, aplikasi memberi peringatan. Kejadian keluar ujian tetap dicatat."
 }
