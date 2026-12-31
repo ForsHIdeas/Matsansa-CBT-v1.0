@@ -1,10 +1,10 @@
 {
-  "versionCode": 52,
+  "versionCode": 53,
   "versionName": "2.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build52.apk",
-  "size": 1737038,
-  "sha256": "9D08DC1CB947E4959EBAFB97EBDA276B7DA2C53B4DAF1C09C8707D2AE601FEF4",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build53.apk",
+  "size": 1738665,
+  "sha256": "BD31CD580466D40AE189A93ACC436D0CB55D322F1819FBD5D8870289D438E808",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Tombol volume turun dan bisu yang diterima aplikasi ditahan selama ujian. Alarm menunggu speaker HP siap dan tetap mengikuti batasan perangkat. Jika koneksi terputus saat verifikasi token, aplikasi mencoba kembali dan menampilkan petunjuk jika gagal. Ketuk Refresh saat ujian untuk memeriksa keputusan pengawas. Sesi yang dihentikan tidak dinilai. Ujian ulang memakai token aktif dan bukti baru."
+  "changelog": "Hapus satu profil lewat Profil Siswa tanpa menghapus nilai dan riwayat ujian. Satu HP dapat menyimpan dua nama berbeda. Huruf besar dan spasi tambahan tidak membuat profil baru. Profil yang sudah terhubung akan mengikuti penghapusan oleh pengawas saat sinkronisasi setelah ujian selesai."
 }

@@ -1,20 +1,23 @@
 # Matsansa CBT untuk Android
 
-**Versi 2.0 · Build 52** &nbsp; | &nbsp; ForsHIdeas &nbsp; | &nbsp; Untuk uji coba
+**Versi 2.0 · Build 53** &nbsp; | &nbsp; ForsHIdeas &nbsp; | &nbsp; Untuk uji coba
 
-[Unduh Matsansa CBT untuk Android](https://github.com/ForsHIdeas/Matsansa-CBT-v1.0/raw/refs/heads/main/Matsansa-CBT-Build52.apk) · 1,74 MB
+[Unduh Matsansa CBT untuk Android](https://github.com/ForsHIdeas/Matsansa-CBT-v1.0/raw/refs/heads/main/Matsansa-CBT-Build53.apk) · 1,74 MB
 
 ## Cara memperbarui
 
 1. Tunggu bukti penerimaan jawaban. Jika masih tertunda, minta bantuan pengawas.
 2. Unduh APK di atas atau periksa pembaruan di aplikasi. Pasang sebagai pembaruan tanpa menghapus aplikasi dan datanya.
-3. Pastikan versi di aplikasi menunjukkan Build 52 sebelum memulai ujian baru.
+3. Pastikan versi di aplikasi menunjukkan Build 53 sebelum memulai ujian baru.
 
 ## Perubahan versi 2.0
 
-- Tombol volume turun dan bisu yang diterima aplikasi ditahan selama ujian. Alarm menunggu speaker HP siap dan tetap mengikuti batasan perangkat.
-- Jika koneksi terputus saat verifikasi token, aplikasi mencoba kembali dan menampilkan petunjuk jika gagal.
-- Ketuk Refresh saat ujian untuk memeriksa keputusan pengawas. Sesi yang dihentikan tidak dinilai. Ujian ulang memakai token aktif dan bukti baru.
+- Hapus satu profil lewat Profil Siswa tanpa menghapus nilai dan riwayat ujian.
+- Satu HP dapat menyimpan dua nama berbeda. Huruf besar dan spasi tambahan tidak membuat profil baru.
+- Profil yang sudah terhubung akan mengikuti penghapusan oleh pengawas saat sinkronisasi setelah ujian selesai.
+- Dashboard 19 memiliki konfirmasi hapus profil dan area unggah soal tanpa animasi.
+
+Selesaikan pengiriman jawaban sebelum menghapus profil. Hapus dari HP hanya menghapus profil lokal. Untuk melepas ikatan akun sekolah, hubungi pengawas.
 
 Saat pelanggaran terdeteksi, aplikasi meminta volume alarm maksimum sementara pada speaker HP. Volume dikembalikan setelah alarm berhenti. Volume media terpisah. Android dapat membatasi alarm.
 
@@ -28,6 +31,6 @@ Android 6 atau lebih baru, perangkat ARM 32-bit dan 64-bit. Dukungan perangkat p
 
 - Nama paket `com.mtsn1makassar.matsansacbt`
 - SHA-256 sertifikat `E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD`
-- SHA-256 APK `9D08DC1CB947E4959EBAFB97EBDA276B7DA2C53B4DAF1C09C8707D2AE601FEF4`
+- SHA-256 APK `BD31CD580466D40AE189A93ACC436D0CB55D322F1819FBD5D8870289D438E808`
 
 [Informasi versi untuk aplikasi](./update.json)
