@@ -1,10 +1,10 @@
 {
-  "versionCode": 53,
+  "versionCode": 54,
   "versionName": "2.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build53.apk",
-  "size": 1738665,
-  "sha256": "BD31CD580466D40AE189A93ACC436D0CB55D322F1819FBD5D8870289D438E808",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build54.apk",
+  "size": 1739657,
+  "sha256": "EA3978D4F1A9AC4EAAD7FFC5D8F2E644611D3ADBE2EB19877EBCC98D8BEF78C3",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Hapus satu profil lewat Profil Siswa tanpa menghapus nilai dan riwayat ujian. Satu HP dapat menyimpan dua nama berbeda. Huruf besar dan spasi tambahan tidak membuat profil baru. Profil yang sudah terhubung akan mengikuti penghapusan oleh pengawas saat sinkronisasi setelah ujian selesai."
+  "changelog": "Isi NIS sendiri di bawah kelas sebelum memulai ujian baru. Profil lama dapat dilengkapi tanpa menghapus riwayat. Dua siswa bernama sama bisa memakai satu HP jika NIS dan identitas kelas atau nomor urutnya berbeda. NIS yang sama tetap dikenali meskipun ditulis tanpa titik. Angka nol di depan tetap disimpan."
 }
