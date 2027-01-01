@@ -1,10 +1,10 @@
 {
-  "versionCode": 54,
+  "versionCode": 55,
   "versionName": "2.0",
   "packageName": "com.mtsn1makassar.matsansacbt",
-  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build54.apk",
-  "size": 1739657,
-  "sha256": "EA3978D4F1A9AC4EAAD7FFC5D8F2E644611D3ADBE2EB19877EBCC98D8BEF78C3",
+  "apkUrl": "https://raw.githubusercontent.com/ForsHIdeas/Matsansa-CBT-v1.0/main/Matsansa-CBT-Build55.apk",
+  "size": 1739681,
+  "sha256": "D6DDE3B700EAD87E1EF950417A3D5AB29BA1E84A0E797E191AB806A0E2F0FDC4",
   "signerSha256": "E0126AB111133E94E66DCD839B92839BCED80C3325687C3568F521B1D33ED3DD",
-  "changelog": "Isi NIS sendiri di bawah kelas sebelum memulai ujian baru. Profil lama dapat dilengkapi tanpa menghapus riwayat. Dua siswa bernama sama bisa memakai satu HP jika NIS dan identitas kelas atau nomor urutnya berbeda. NIS yang sama tetap dikenali meskipun ditulis tanpa titik. Angka nol di depan tetap disimpan."
+  "changelog": "Label NIS wajib diisi tampil langsung di atas kolom. NIS tetap bisa ditulis dengan atau tanpa titik. Nol di depan tetap tersimpan. Pesan saat menyimpan membedakan NIS kosong dan format yang perlu diperiksa."
 }
